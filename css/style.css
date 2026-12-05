@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; }
+body { font-family: "Segoe UI", system-ui, sans-serif; color: #3b2a20; background: #fbf6f0; }
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 8vw; }
+.logo { font-weight: 700; font-size: 22px; color: #6b3e26; text-decoration: none; }
+.nav a { margin-left: 24px; color: #3b2a20; text-decoration: none; }
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 40px; padding: 60px 8vw; }
+.hero h1 { font-size: 56px; line-height: 1.1; margin-bottom: 18px; }
+.hero p { font-size: 19px; max-width: 460px; margin-bottom: 28px; }
+.hero img { width: 340px; }
+.button { background: #6b3e26; color: white; padding: 12px 26px; border-radius: 24px; text-decoration: none; }
+.menu { padding: 40px 8vw; }
+.menu h2 { margin-bottom: 18px; }
+.menu ul { list-style: none; padding: 0; max-width: 520px; }
+.menu li { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #d9c3b0; }
+footer { padding: 40px 8vw; color: #7a6152; }
+.year { margin-top: 6px; font-size: 14px; }
