@@ -12,5 +12,5 @@ body { font-family: "Segoe UI", system-ui, sans-serif; color: #3b2a20; backgroun
 .menu h2 { margin-bottom: 18px; }
 .menu ul { list-style: none; padding: 0; max-width: 520px; }
 .menu li { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #d9c3b0; }
-footer { padding: 40px 8vw; color: #7a6152; }
+footer { padding: 40px 8vw; color: #7a6152; background: #f3ebe1; }
 .year { margin-top: 6px; font-size: 14px; }
