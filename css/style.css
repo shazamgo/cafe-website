@@ -9,7 +9,7 @@ body { font-family: "Segoe UI", system-ui, sans-serif; color: #3b2a20; backgroun
 .hero img { width: 340px; }
 .button { background: #2f7d5b; color: white; padding: 12px 26px; border-radius: 24px; text-decoration: none; }
 .menu { padding: 40px 8vw; }
-.menu h2 { margin-bottom: 18px; }
+.menu h2 { margin-bottom: 18px; font-size: 2rem; }
 .menu ul { list-style: none; padding: 0; max-width: 520px; }
 .menu li { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #d9c3b0; }
 footer { padding: 40px 8vw; color: #7a6152; background: #f3ebe1; }
